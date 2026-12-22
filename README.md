@@ -107,4 +107,4 @@ ASP.NET MVC & REST API · Gas Cylinder Ordering & Delivery · Ibn Hisham School 
 > This portfolio is continuously updated as I complete new projects and gain more experience. Each project folder contains its own detailed README.md.
 
 **Hosam Mohamed Mustafa** — Data Analyst | Data Engineer | Data Scientist | ML Engineer | NLP & Computer Vision  
-*Alexandria, Egypt • 2026*
+*Alexandria, Egypt • 
